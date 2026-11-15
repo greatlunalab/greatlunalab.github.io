@@ -3,12 +3,161 @@
   "settings": {
     "highlight_names": [
       "Yue Jiang",
-      "Kewen Peng"
+      "Kewen Peng",
+      "Beichen Xue",
+      "Eunhye Kim",
+      "Chenming Ge",
+      "Chengyang Shi",
+      "Zicong Geng",
+      "Jewan Chae",
+      "Parth Desai",
+      "Kaden Salem",
+      "Yura Hwang",
+      "Bingkun Han",
+      "Aryan Garg",
+      "Linjie Qiu",
+      "Duotun Wang"
     ],
     "earlier_work_before": 0,
     "earlier_work_label": "Selected Earlier Work"
   },
   "publications": [
+    {
+      "id": "gaze-navigation-visualizations",
+      "title": "Toward Human-Like Task-Driven Gaze Navigation for Visualizations",
+      "authors": [
+        "Beichen Xue",
+        "Enkelejda Kasneci",
+        "Yue Jiang"
+      ],
+      "note": "Minor revision",
+      "venue": "CHI 2027",
+      "venue_type": "ACM CHI Conference on Human Factors in Computing Systems",
+      "year": 2027,
+      "description": "",
+      "links": [],
+      "tags": [
+        "Eye Tracking",
+        "Visualization",
+        "Gaze Navigation"
+      ],
+      "thumb": "assets/conferences/chi-2027.svg"
+    },
+    {
+      "id": "dashtrace",
+      "title": "DashTrace: Understanding Task-Driven Visual Attention and Multimodal Behavior in Analytical Dashboards",
+      "authors": [
+        "Yura Hwang",
+        "Beichen Xue",
+        "Yin Yang",
+        "Yue Jiang"
+      ],
+      "note": "Major revision",
+      "venue": "CHI 2027",
+      "venue_type": "ACM CHI Conference on Human Factors in Computing Systems",
+      "year": 2027,
+      "description": "",
+      "links": [],
+      "tags": [
+        "Visual Attention",
+        "Dashboards",
+        "Multimodal Interaction"
+      ],
+      "thumb": "assets/conferences/chi-2027.svg"
+    },
+    {
+      "id": "a11yltnav",
+      "title": "A11yLTLNav: Automatic Detection of Accessibility Navigation Failures",
+      "authors": [
+        "Chenming Ge",
+        "Kewen Peng",
+        "Chengyang Shi",
+        "Ben Greenman",
+        "Yue Jiang"
+      ],
+      "note": "Major revision",
+      "venue": "CHI 2027",
+      "venue_type": "ACM CHI Conference on Human Factors in Computing Systems",
+      "year": 2027,
+      "description": "",
+      "links": [],
+      "tags": [
+        "Accessibility",
+        "Navigation",
+        "UI Testing"
+      ],
+      "thumb": "assets/conferences/chi-2027.svg"
+    },
+    {
+      "id": "pace-by-gaze",
+      "title": "Pace by Gaze: A Gaze-Informed Simulator of Constrained Cursor Movement",
+      "authors": [
+        "Xiangyu Zhou",
+        "Beichen Xue",
+        "Yue Jiang",
+        "Steve Oney"
+      ],
+      "note": "Major revision",
+      "venue": "CHI 2027",
+      "venue_type": "ACM CHI Conference on Human Factors in Computing Systems",
+      "year": 2027,
+      "description": "",
+      "links": [],
+      "tags": [
+        "Eye Tracking",
+        "Cursor Movement",
+        "Simulation"
+      ],
+      "thumb": "assets/conferences/chi-2027.svg"
+    },
+    {
+      "id": "generative-ui-definition",
+      "title": "Generative User Interfaces: A Definition and Design Space",
+      "authors": [
+        "Katja Pott*",
+        "Eunhye Kim* (co-first author)",
+        "...",
+        "Kewen Peng",
+        "...",
+        "Beichen Xue",
+        "...",
+        "Yue Jiang",
+        "et al."
+      ],
+      "note": "Minor revision; *Equal Contribution. Students and supervisors are listed in alphabetical order respectively, except the first authors.",
+      "venue": "CHI 2027",
+      "venue_type": "ACM CHI Conference on Human Factors in Computing Systems",
+      "year": 2027,
+      "description": "",
+      "links": [],
+      "tags": [
+        "Generative UI",
+        "Design Space",
+        "Human-AI Interaction"
+      ],
+      "thumb": "assets/conferences/chi-2027.svg"
+    },
+    {
+      "id": "controlgui",
+      "title": "ControlGUI: Guiding Generative GUI Exploration through Wireframe and Perceptual Visual Flow",
+      "authors": [
+        "Aryan Garg*",
+        "Yue Jiang*",
+        "Antti Oulasvirta"
+      ],
+      "note": "*Equal Contribution",
+      "venue": "IUI 2027",
+      "venue_type": "ACM Conference on Intelligent User Interfaces",
+      "year": 2027,
+      "description": "",
+      "links": [],
+      "tags": [
+        "Generative UI",
+        "Wireframes",
+        "Perceptual Flow"
+      ],
+      "thumb": "assets/conferences/iui-2027.png"
+    },
     {
       "id": "seekui",
       "title": "SeekUI: Predicting Visual Search Behavior on Graphical User Interfaces with a Reward-Augmented Vision Language Model",
@@ -42,7 +191,7 @@
         "Vision Language Models",
         "Graphical UI"
       ],
-      "thumb": "assets/papers/seekui.jpg",
+      "thumb": "assets/conferences/chi-2026.png",
       "video": "https://yuejiang-nj.github.io/Publications/2026CHI_SeekUI/video.mp4"
     },
     {
@@ -68,8 +217,174 @@
         "Privacy",
         "HCI"
       ],
-      "thumb": "assets/papers/mindgap.jpg",
+      "thumb": "assets/conferences/chi-2026.png",
       "video": "https://youtu.be/tUaWvoV93dk"
+    },
+    {
+      "id": "maru",
+      "title": "Maru: Information Architecture as a Shared Language for Generating Aligned and Persistent User Interfaces",
+      "authors": [
+        "Eunhye Kim",
+        "DaEun Choi",
+        "Bryan Min",
+        "Hyunjung Yi",
+        "Yue Jiang",
+        "Juho Kim"
+      ],
+      "note": null,
+      "venue": "UIST 2026",
+      "venue_type": "ACM Symposium on User Interface Software and Technology",
+      "year": 2026,
+      "description": "",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://yuejiang-nj.github.io/Publications/2026UIST_Maru/paper.pdf"
+        }
+      ],
+      "tags": [
+        "Generative UI",
+        "Information Architecture",
+        "UI Design"
+      ],
+      "thumb": "assets/conferences/uist-2026.png"
+    },
+    {
+      "id": "spatula",
+      "title": "Spatula: Exploring On-Demand In-Situ Interfaces and Interaction for Attribute Control",
+      "authors": [
+        "Boyu Li",
+        "Linjie Qiu",
+        "Lin-Ping Yuan",
+        "Duotun Wang",
+        "Yue Jiang",
+        "Zeyu Wang",
+        "Hongbo Fu"
+      ],
+      "note": null,
+      "venue": "UIST 2026",
+      "venue_type": "ACM Symposium on User Interface Software and Technology",
+      "year": 2026,
+      "description": "",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://yuejiang-nj.github.io/Publications/2026UIST_Spatula/paper.pdf"
+        }
+      ],
+      "tags": [
+        "In-Situ Interaction",
+        "Attribute Control",
+        "User Interfaces"
+      ],
+      "thumb": "assets/conferences/uist-2026.png"
+    },
+    {
+      "id": "genai-mr-survey",
+      "title": "Visual Generative Artificial Intelligence (GenAI) in Mixed Reality (MR): A Survey of Techniques, Interaction Designs, and Evaluations",
+      "authors": [
+        "Duotun Wang",
+        "Linjie Qiu",
+        "Linlin Cai",
+        "Yue Jiang",
+        "Mingming Fan",
+        "Zeyu Wang"
+      ],
+      "note": null,
+      "venue": "IJHCI 2026",
+      "venue_type": "International Journal of Human-Computer Interaction",
+      "year": 2026,
+      "description": "",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://yuejiang-nj.github.io/Publications/2026IJHCI_GenAI_XR/paper.pdf"
+        }
+      ],
+      "tags": [
+        "Generative AI",
+        "Mixed Reality",
+        "Survey"
+      ],
+      "thumb": "assets/conferences/ijhci.svg"
+    },
+    {
+      "id": "task-aligned-gen-vis",
+      "title": "Task-Aligned Layered Evaluation for Generative Visualizations",
+      "authors": [
+        "Eunhye Kim",
+        "Meng Chen",
+        "Yue Jiang"
+      ],
+      "note": null,
+      "venue": "IEEE VIS 2026",
+      "venue_type": "Workshop on Visualization and Generative AI",
+      "year": 2026,
+      "description": "",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://yuejiang-nj.github.io/Publications/2026VIS_GenAI/paper.pdf"
+        }
+      ],
+      "tags": [
+        "Generative AI",
+        "Visualization",
+        "Evaluation"
+      ],
+      "thumb": "assets/conferences/ieee-vis-2026.svg"
+    },
+    {
+      "id": "portrait-composition-guidance",
+      "title": "Vision-Language Models with In-Context Learning for In-Camera Portrait Composition Guidance",
+      "authors": [
+        "Duotun Wang",
+        "Rui Cao",
+        "Kunyu Feng",
+        "Wanling Li",
+        "Qian Zhong",
+        "Zhijing Shao",
+        "Yue Jiang",
+        "Zhiming Hu",
+        "Mingming Fan",
+        "Zeyu Wang"
+      ],
+      "note": null,
+      "venue": "UIST 2026",
+      "venue_type": "Poster",
+      "year": 2026,
+      "description": "",
+      "links": [],
+      "tags": [
+        "Vision Language Models",
+        "Photography",
+        "In-Context Learning"
+      ],
+      "thumb": "assets/conferences/uist-2026.png"
+    },
+    {
+      "id": "scanpath-metrics-information-display",
+      "title": "Is this it? Benchmarking Scanpath Metrics for Information Display",
+      "authors": [
+        "Yao Wang",
+        "Junichi Nagasawa",
+        "Danqing Shi",
+        "Chuhan Jiao",
+        "Yue Jiang",
+        "Andreas Bulling"
+      ],
+      "note": "Yue Jiang, corresponding author",
+      "venue": "ETRA 2026",
+      "venue_type": "Eye Tracking Metrics Workshop (METR)",
+      "year": 2026,
+      "description": "",
+      "links": [],
+      "tags": [
+        "Eye Tracking",
+        "Scanpaths",
+        "Evaluation"
+      ],
+      "thumb": "assets/conferences/etra-2026.png"
     },
     {
       "id": "workshop26",
@@ -104,7 +419,7 @@
         "Multimodal",
         "UI Agents"
       ],
-      "thumb": "assets/papers/workshop26.png"
+      "thumb": "assets/conferences/chi-2026.png"
     },
     {
       "id": "vrwhisper",
@@ -130,7 +445,7 @@
         "Social Computing",
         "Privacy"
       ],
-      "thumb": "assets/papers/vrwhisper.jpg",
+      "thumb": "assets/conferences/ieee-vr-2025.png",
       "video": "https://youtu.be/fNkiosQOogs"
     },
     {
@@ -158,7 +473,7 @@
         "Vision Language Models",
         "LLM"
       ],
-      "thumb": "assets/papers/iluvui.jpg"
+      "thumb": "assets/conferences/iui-2025.png"
     },
     {
       "id": "eyeformer",
@@ -202,7 +517,7 @@
         "Transformers",
         "Personalization"
       ],
-      "thumb": "assets/papers/eyeformer.jpg",
+      "thumb": "assets/conferences/uist-2024.svg",
       "video": "https://yuejiang-nj.github.io/Publications/2024UIST_EyeFormer/project_page/video.mp4"
     },
     {
@@ -234,7 +549,7 @@
         "GNN",
         "GUI Representation"
       ],
-      "thumb": "assets/papers/graph4gui.jpg"
+      "thumb": "assets/conferences/chi-2024.svg"
     },
     {
       "id": "ueyes",
@@ -283,7 +598,7 @@
         "Visual Saliency",
         "Dataset"
       ],
-      "thumb": "assets/papers/ueyes.jpg",
+      "thumb": "assets/conferences/chi-2023.svg",
       "video": "https://www.youtube.com/watch?v=hv5nIQdhMLI"
     },
     {
@@ -320,7 +635,8 @@
         "Eye Tracking",
         "Visual Search",
         "Graphical UI"
-      ]
+      ],
+      "thumb": "assets/conferences/ijhcs.svg"
     },
     {
       "id": "workshop25",
@@ -349,7 +665,8 @@
         "Workshop",
         "Computational UI",
         "AI"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2025.png"
     },
     {
       "id": "dreamstruct",
@@ -382,7 +699,8 @@
         "Synthetic Data",
         "UI Understanding",
         "Vision Language Models"
-      ]
+      ],
+      "thumb": "assets/conferences/eccv-2024.svg"
     },
     {
       "id": "axnav",
@@ -415,7 +733,8 @@
         "UI Automation",
         "Natural Language"
       ],
-      "video": "https://www.youtube.com/watch?v=DyMHlOvOfbs"
+      "video": "https://www.youtube.com/watch?v=DyMHlOvOfbs",
+      "thumb": "assets/conferences/chi-2024.svg"
     },
     {
       "id": "flexdoc",
@@ -445,7 +764,8 @@
         "Layout Optimization",
         "Computational UI"
       ],
-      "video": "https://youtu.be/xY7SAXq_sXA"
+      "video": "https://youtu.be/xY7SAXq_sXA",
+      "thumb": "assets/conferences/vlhcc-2024.png"
     },
     {
       "id": "visrecall-plus-plus",
@@ -473,7 +793,8 @@
         "Eye Tracking",
         "Visualization",
         "Recallability"
-      ]
+      ],
+      "thumb": "assets/conferences/etra-2024.svg"
     },
     {
       "id": "scanpath-design-decisions",
@@ -499,7 +820,8 @@
         "Eye Tracking",
         "Scanpath Modeling",
         "Visual Saliency"
-      ]
+      ],
+      "thumb": "assets/conferences/etra-2024.svg"
     },
     {
       "id": "chi24-doctoral-consortium",
@@ -521,7 +843,8 @@
       "tags": [
         "Doctoral Consortium",
         "Graphical UI"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2024.svg"
     },
     {
       "id": "iluvui-chi24-workshop",
@@ -547,7 +870,8 @@
         "Workshop Paper",
         "UI Understanding",
         "Vision Language Models"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2024.svg"
     },
     {
       "id": "suggesting-colors-gnn",
@@ -568,7 +892,8 @@
         "Workshop Paper",
         "Graph Neural Networks",
         "UI Design"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2024.svg"
     },
     {
       "id": "workshop24",
@@ -601,7 +926,8 @@
       "tags": [
         "Workshop",
         "Computational UI"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2024.svg"
     },
     {
       "id": "ueyes-workshop",
@@ -629,7 +955,8 @@
         "Workshop Paper",
         "Eye Tracking",
         "Dataset"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2023.svg"
     },
     {
       "id": "ui-design-assistance-demo",
@@ -657,7 +984,8 @@
         "Interactivity",
         "UI Design",
         "Computational UI"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2023.svg"
     },
     {
       "id": "workshop23",
@@ -688,7 +1016,8 @@
       "tags": [
         "Workshop",
         "Computational UI"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2023.svg"
     },
     {
       "id": "petmei23",
@@ -719,7 +1048,8 @@
         "Workshop",
         "Eye Tracking",
         "Mobile Interaction"
-      ]
+      ],
+      "thumb": "assets/conferences/etra-2023.svg"
     },
     {
       "id": "disability-semantics",
@@ -737,7 +1067,8 @@
       "tags": [
         "Accessibility",
         "Academic Writing"
-      ]
+      ],
+      "thumb": "assets/conferences/accesssigchi-2023.svg"
     },
     {
       "id": "hifecap",
@@ -780,7 +1111,8 @@
         "Computer Vision",
         "3D Reconstruction"
       ],
-      "video": "https://youtu.be/WWnftRlg-E4"
+      "video": "https://youtu.be/WWnftRlg-E4",
+      "thumb": "assets/conferences/bmvc-2022.png"
     },
     {
       "id": "gender-cards",
@@ -808,7 +1140,8 @@
         "Human-AI Interaction",
         "Gender",
         "Writing Assistance"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2022.svg"
     },
     {
       "id": "workshop22",
@@ -842,7 +1175,8 @@
       "tags": [
         "Workshop",
         "Computational UI"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2022.svg"
     },
     {
       "id": "layout-autocompletion-ai-day",
@@ -862,7 +1196,8 @@
         "Graph Neural Networks",
         "Layout Autocompletion",
         "Computational UI"
-      ]
+      ],
+      "thumb": "assets/conferences/fcai-ai-day-2022.png"
     },
     {
       "id": "reverseorc",
@@ -892,7 +1227,8 @@
         "OR-Constraints",
         "Reverse Engineering"
       ],
-      "video": "https://youtu.be/uBVRtUvLFSk"
+      "video": "https://youtu.be/uBVRtUvLFSk",
+      "thumb": "assets/conferences/chi-2021.png"
     },
     {
       "id": "vid2doppler",
@@ -923,7 +1259,8 @@
         "Doppler Radar",
         "Privacy"
       ],
-      "video": "https://youtu.be/TKin-A3xYGc"
+      "video": "https://youtu.be/TKin-A3xYGc",
+      "thumb": "assets/conferences/chi-2021.png"
     },
     {
       "id": "positive-energy",
@@ -951,7 +1288,8 @@
         "Social Media",
         "Misinformation",
         "CSCW"
-      ]
+      ],
+      "thumb": "assets/conferences/cscw-2021.svg"
     },
     {
       "id": "sdiff",
@@ -994,7 +1332,8 @@
         "3D Reconstruction",
         "Computer Vision"
       ],
-      "video": "https://youtu.be/l3h9JZHAOqI"
+      "video": "https://youtu.be/l3h9JZHAOqI",
+      "thumb": "assets/conferences/cvpr-2020.png"
     },
     {
       "id": "orcsolver",
@@ -1041,7 +1380,8 @@
         "OR-Constraints",
         "Computational UI"
       ],
-      "video": "https://youtu.be/0S77vVG8btE"
+      "video": "https://youtu.be/0S77vVG8btE",
+      "thumb": "assets/conferences/chi-2020.svg"
     },
     {
       "id": "government-dividend",
@@ -1068,7 +1408,8 @@
         "Social Media",
         "Misinformation",
         "HCI"
-      ]
+      ],
+      "thumb": "assets/conferences/chi-2020.svg"
     },
     {
       "id": "docshop",
@@ -1085,7 +1426,8 @@
       "tags": [
         "Documents",
         "Research Expo"
-      ]
+      ],
+      "thumb": "assets/conferences/adobe-research-2020.png"
     },
     {
       "id": "orc-layout",
@@ -1124,7 +1466,8 @@
         "OR-Constraints",
         "Computational UI"
       ],
-      "video": "https://youtu.be/eiEmLTfPDZQ"
+      "video": "https://youtu.be/eiEmLTfPDZQ",
+      "thumb": "assets/conferences/chi-2019.svg"
     }
   ]
 }

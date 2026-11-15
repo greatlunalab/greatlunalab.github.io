@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-labelledby="title">
+  <title id="title">Publication venue</title>
+  <rect width="480" height="270" fill="#fff"/>
+  <rect x="48" y="45" width="84" height="84" rx="10" fill="#940000"/>
+  <rect x="72" y="69" width="36" height="36" fill="#ff5858"/>
+  <text x="48" y="178" fill="#1a0000" font-family="Arial, sans-serif" font-size="33" font-weight="700">LUNA LAB</text>
+  <text x="48" y="215" fill="#555" font-family="Arial, sans-serif" font-size="23">Publication</text>
+</svg>

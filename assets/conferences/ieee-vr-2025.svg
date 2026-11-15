@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-labelledby="title">
+  <title id="title">IEEE VR 2025</title>
+  <rect width="480" height="270" fill="#fff"/>
+  <rect x="34" y="34" width="84" height="84" rx="12" fill="#00629b"/>
+  <path d="M55 56h42L76 101z" fill="#fff"/>
+  <text x="142" y="91" fill="#00629b" font-family="Arial, sans-serif" font-size="49" font-weight="700">IEEE VR</text>
+  <text x="144" y="133" fill="#333" font-family="Arial, sans-serif" font-size="24">2025</text>
+</svg>

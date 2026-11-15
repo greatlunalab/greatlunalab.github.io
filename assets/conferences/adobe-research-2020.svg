@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-labelledby="title">
+  <title id="title">Adobe Research Project Expo 2020</title>
+  <rect width="480" height="270" fill="#fff"/>
+  <path d="M52 194 114 57h34l62 137h-41l-38-96-38 96z" fill="#ed1c24"/>
+  <text x="236" y="113" fill="#ed1c24" font-family="Arial, sans-serif" font-size="48" font-weight="700">Adobe</text>
+  <text x="239" y="154" fill="#444" font-family="Arial, sans-serif" font-size="28">Research</text>
+  <text x="239" y="197" fill="#444" font-family="Arial, sans-serif" font-size="23">Project Expo · 2020</text>
+</svg>
