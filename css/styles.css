@@ -390,6 +390,36 @@ main { padding-top: var(--nav-height); }
   color: var(--luna-text-light);
 }
 
+/* News: a one-line ticker that slides up to the next item every few seconds.
+   Without JavaScript, or for visitors who ask for less motion, it is a plain list. */
+.news-title {
+  font-weight: 600; font-size: 0.97rem; font-family: var(--font-sans); letter-spacing: normal;
+  color: var(--luna-primary); margin-bottom: 0.6rem;
+}
+.news-list { list-style: none; margin: 0 0 1.8rem; padding: 0; }
+.news-list li {
+  display: flex; gap: 0.9rem; align-items: baseline;
+  padding: 0.45rem 0; border-bottom: 1px solid var(--luna-gray-mid);
+  font-size: 0.9rem; color: var(--luna-text);
+  text-align: left; hyphens: manual;   /* no justified spacing or broken words in one-line news */
+}
+.news-list li:first-child { border-top: 1px solid var(--luna-gray-mid); }
+.news-list time { flex: none; min-width: 4.6rem; color: var(--luna-accent); font-weight: 600; font-size: 0.82rem; }
+
+.news-list.is-ticker {
+  position: relative; overflow: hidden; min-height: 2.4rem;   /* the script sets the height to fit the longest item */
+  border-top: 1px solid var(--luna-gray-mid); border-bottom: 1px solid var(--luna-gray-mid);
+  border-left: 4px solid var(--luna-accent); padding-left: 0.9rem;
+}
+.news-list.is-ticker li {
+  position: absolute; left: 0.9rem; right: 0; top: 0;
+  border: 0; padding: 0.55rem 0;
+  opacity: 0; transform: translateY(100%);
+  transition: transform 0.6s ease, opacity 0.6s ease;
+}
+.news-list.is-ticker li.is-active { opacity: 1; transform: translateY(0); }
+.news-list.is-ticker li.is-leaving { opacity: 0; transform: translateY(-100%); }
+
 @media (max-width: 768px) {
   .about-grid { grid-template-columns: 1fr; }
   .research-themes { grid-template-columns: 1fr; }
